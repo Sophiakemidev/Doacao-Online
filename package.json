@@ -7,15 +7,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SophiaAkemi1/Doacao-Online.git"
+    "url": "git+https://github.com/Sophiakemidev/Doacao-Online.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/SophiaAkemi1/Doacao-Online/issues"
+    "url": "https://github.com/Sophiakemidev/Doacao-Online/issues"
   },
-  "homepage": "https://github.com/SophiaAkemi1/Doacao-Online#readme",
+  "homepage": "https://github.com/Sophiakemidev/Doacao-Online#readme",
   "description": "",
   "dependencies": {
     "cors": "^2.8.5",
